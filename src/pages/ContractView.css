@@ -1,0 +1,10 @@
+.contract-view {
+  width: 100%;
+}
+
+.contract-view-title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+}
+

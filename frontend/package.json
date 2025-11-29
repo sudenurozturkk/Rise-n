@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "smart-rent-vault-frontend": "file:.."
+  }
+}
